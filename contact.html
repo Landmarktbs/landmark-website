@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Joshua Wright at Landmark Tax and Bookkeeping Services.">
+  <title>Contact | Landmark Tax and Bookkeeping Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Landmark Tax and Bookkeeping Services home">
+      <img src="images/logo-horizontal.png" alt="Landmark Tax and Bookkeeping Services logo">
+    </a>
+
+    <button class="menu-toggle" aria-label="Open menu">Menu</button>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="button gold" href="contact.html">Schedule a Call</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h1>Schedule a consultation with Joshua Wright.</h1>
+      <p>Ready for clearer books, better reporting, or tax support? Reach out to Landmark Tax and Bookkeeping Services.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="container contact-grid">
+      <div class="contact-card">
+        <h2>Get in touch.</h2>
+        <p><strong>Phone:</strong> <a href="tel:17132546207">(713) 254-6207</a></p>
+        <p><strong>Email:</strong> <a href="mailto:joshua@landmarktbs.com">joshua@landmarktbs.com</a></p>
+        <p><strong>Services:</strong> Tax preparation, bookkeeping, payroll support, reporting, and financial guidance.</p>
+      </div>
+
+      <form name="contact" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+        <label for="service">What do you need help with?</label>
+        <select id="service" name="service">
+          <option>Tax Preparation</option>
+          <option>Bookkeeping</option>
+          <option>Payroll / Reporting</option>
+          <option>Church or Nonprofit Support</option>
+          <option>Not sure yet</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us a little about what you need."></textarea>
+        <button class="button gold" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <p>© 2026 Landmark Tax and Bookkeeping Services. All rights reserved.</p>
+    <p><a href="tel:17132546207">(713) 254-6207</a> • <a href="mailto:joshua@landmarktbs.com">joshua@landmarktbs.com</a></p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
